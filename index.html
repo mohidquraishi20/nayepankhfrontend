@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NayePankh Foundation — Giving Wings to Dreams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ─────────────────────────────────────────────── -->
+  <nav class="nav" id="navbar">
+    <div class="nav-brand">
+      <svg class="nav-logo-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="18" cy="18" r="18" fill="#0A4B8C"/>
+        <path d="M18 26 C10 20, 6 14, 10 10 C13 7, 17 9, 18 13 C19 9, 23 7, 26 10 C30 14, 26 20, 18 26Z" fill="#F59E0B"/>
+      </svg>
+      <span class="nav-brand-text">NayePankh</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#join">Get Involved</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg id="sunIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <a href="https://nayepankh.com/donate" class="btn-donate-sm" target="_blank">Donate Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── MOBILE NAV ─────────────────────────────────────────── -->
+  <div class="mobile-nav" id="mobileNav">
+    <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+    <a href="#about" onclick="closeMobileNav()">About</a>
+    <a href="#programs" onclick="closeMobileNav()">Programs</a>
+    <a href="#join" onclick="closeMobileNav()">Get Involved</a>
+    <a href="#contact" onclick="closeMobileNav()">Contact</a>
+    <a href="https://nayepankh.com/donate" target="_blank" class="btn-primary" style="text-align:center;border-radius:50px;">Donate Now</a>
+  </div>
+
+  <!-- ── HERO ───────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero-bg-circles">
+      <span></span><span></span><span></span>
+    </div>
+
+    <!-- Wings SVG — the signature element -->
+    <div class="hero-wings" aria-hidden="true">
+      <svg width="120" height="72" viewBox="0 0 120 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Left wing -->
+        <path d="M60 58 C35 44, 10 32, 16 16 C22 4, 42 8, 52 26 C54 30, 56 38, 58 46Z" fill="#F59E0B" opacity="0.9"/>
+        <path d="M60 58 C38 50, 18 42, 22 28 C26 18, 44 20, 54 36Z" fill="white" opacity="0.20"/>
+        <!-- Right wing -->
+        <path d="M60 58 C85 44, 110 32, 104 16 C98 4, 78 8, 68 26 C66 30, 64 38, 62 46Z" fill="#F59E0B" opacity="0.9"/>
+        <path d="M60 58 C82 50, 102 42, 98 28 C94 18, 76 20, 66 36Z" fill="white" opacity="0.20"/>
+        <!-- Body -->
+        <ellipse cx="60" cy="60" rx="5" ry="8" fill="white" opacity="0.95"/>
+      </svg>
+    </div>
+
+    <p class="hero-eyebrow">UP Govt · 80G & 12A Registered NGO</p>
+    <h1 class="hero-headline">
+      Giving <em>New Wings</em> to Those Who Need to Fly
+    </h1>
+    <p class="hero-sub">NayePankh Foundation is one of India's largest student-led NGOs — bringing smiles through food, education, clothing, and dignity.</p>
+    <div class="hero-cta">
+      <a href="https://nayepankh.com/donate" class="btn-primary" target="_blank">Donate Today</a>
+      <a href="#about" class="btn-outline">Our Story</a>
+    </div>
+    <div class="hero-badges">
+      <span class="hero-badge">🏛 Government Registered</span>
+      <span class="hero-badge">📰 Newspaper Recognised</span>
+      <span class="hero-badge">🎓 Student Led</span>
+      <span class="hero-badge">💚 Tax Exempt (80G)</span>
+    </div>
+  </section>
+
+  <!-- ── STATS ──────────────────────────────────────────────── -->
+  <div class="stats" id="statsRow">
+    <div class="stat-card reveal">
+      <div class="stat-number"><span class="counter" data-target="200000">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Lives Impacted</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-1">
+      <div class="stat-number"><span class="counter" data-target="50">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Cities Reached</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-2">
+      <div class="stat-number"><span class="counter" data-target="5000">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Volunteers</div>
+    </div>
+    <div class="stat-card reveal reveal-delay-3">
+      <div class="stat-number"><span class="counter" data-target="3">0</span><span class="stat-suffix">+</span></div>
+      <div class="stat-label">Years of Service</div>
+    </div>
+  </div>
+
+  <!-- ── ABOUT ──────────────────────────────────────────────── -->
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div style="
+          width:100%; aspect-ratio:4/5; border-radius:14px; overflow:hidden;
+          background: linear-gradient(135deg,#0A4B8C,#1A6FC4,#0ea5e9);
+          display:flex; align-items:center; justify-content:center;
+        ">
+          <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="90" cy="90" r="90" fill="white" fill-opacity="0.05"/>
+            <path d="M90 150 C50 122, 10 90, 24 44 C36 8, 72 14, 84 52 C86 58, 88 74, 90 90Z" fill="#F59E0B" opacity="0.85"/>
+            <path d="M90 150 C130 122, 170 90, 156 44 C144 8, 108 14, 96 52 C94 58, 92 74, 90 90Z" fill="#F59E0B" opacity="0.85"/>
+            <path d="M90 150 C60 138, 36 124, 42 100 C50 76, 72 78, 84 96Z" fill="white" opacity="0.18"/>
+            <path d="M90 150 C120 138, 144 124, 138 100 C130 76, 108 78, 96 96Z" fill="white" opacity="0.18"/>
+            <ellipse cx="90" cy="155" rx="14" ry="20" fill="white" opacity="0.90"/>
+            <text x="90" y="30" text-anchor="middle" fill="white" font-family="Georgia" font-size="13" opacity="0.7">नये पंख</text>
+          </svg>
+        </div>
+        <div class="about-img-badge">
+          <strong>2 Lakh+</strong>
+          People helped since<br/>our founding
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow reveal">Who We Are</p>
+        <h2 class="section-title reveal reveal-delay-1">Think Global.<br/>Act Local.</h2>
+        <p class="section-body reveal reveal-delay-2">NayePankh Foundation is a non-governmental organisation driven by students and young changemakers. Founded in Kanpur, we've grown to operate across cities like Ghaziabad, and many more, with operations powered entirely by volunteers who believe in the dignity of every human being.</p>
+        <p class="section-body reveal reveal-delay-2" style="margin-top:0.75rem;">We are registered with the UP Government and hold both 80G and 12A certifications, ensuring your donations are fully tax-exempt and go directly to those who need it most.</p>
+        <div class="about-features reveal reveal-delay-3">
+          <div class="about-feat">
+            <div class="feat-icon">🍱</div>
+            <div>
+              <div class="feat-title">Free Food Drives</div>
+              <div class="feat-desc">Regular annadaan camps feeding thousands every month</div>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">📚</div>
+            <div>
+              <div class="feat-title">Education for All</div>
+              <div class="feat-desc">Free tuitions, stationery, and school supplies for underprivileged children</div>
+            </div>
+          </div>
+          <div class="about-feat">
+            <div class="feat-icon">👗</div>
+            <div>
+              <div class="feat-title">Clothing & Dignity</div>
+              <div class="feat-desc">Cloth drives ensuring warmth and dignity every season</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://nayepankh.com/about-us" class="btn-cta reveal reveal-delay-4" target="_blank" style="display:inline-flex;margin-top:2rem;">
+          Learn More
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROGRAMS ────────────────────────────────────────────── -->
+  <section class="section section-alt" id="programs">
+    <div style="text-align:center;">
+      <p class="eyebrow reveal">What We Do</p>
+      <h2 class="section-title reveal reveal-delay-1" style="max-width:100%;text-align:center;">Our Core Programs</h2>
+      <p class="section-body reveal reveal-delay-2" style="max-width:600px;margin:0 auto;text-align:center;">Every initiative is designed to address a real, immediate need — from hunger to hygiene, from knowledge to kindness.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card reveal">
+        <div class="program-emoji">🍚</div>
+        <div class="program-title">Annadaan</div>
+        <p class="program-desc">Regular food distribution camps ensuring no one sleeps hungry. From cooked meals to dry ration kits, we feed thousands each month.</p>
+        <span class="program-tag">Food Security</span>
+      </div>
+      <div class="program-card reveal reveal-delay-1">
+        <div class="program-emoji">📖</div>
+        <div class="program-title">Shiksha Abhiyan</div>
+        <p class="program-desc">Free tuition classes, books, and stationery for underprivileged children — because every child deserves a fair shot at their future.</p>
+        <span class="program-tag">Education</span>
+      </div>
+      <div class="program-card reveal reveal-delay-2">
+        <div class="program-emoji">🧥</div>
+        <div class="program-title">Vastra Daan</div>
+        <p class="program-desc">Seasonal clothing drives collecting and distributing warm clothes, especially for winter, to families who need them most.</p>
+        <span class="program-tag">Clothing</span>
+      </div>
+      <div class="program-card reveal reveal-delay-3">
+        <div class="program-emoji">🩺</div>
+        <div class="program-title">Health & Hygiene</div>
+        <p class="program-desc">Distribution of sanitary pads and hygiene kits to women and girls, breaking taboos and promoting menstrual health awareness.</p>
+        <span class="program-tag">Healthcare</span>
+      </div>
+      <div class="program-card reveal reveal-delay-1">
+        <div class="program-emoji">🌱</div>
+        <div class="program-title">Skill Development</div>
+        <p class="program-desc">Workshops and training sessions empowering youth and women with marketable skills to build sustainable livelihoods.</p>
+        <span class="program-tag">Empowerment</span>
+      </div>
+      <div class="program-card reveal reveal-delay-2">
+        <div class="program-emoji">🤝</div>
+        <div class="program-title">Crisis Relief</div>
+        <p class="program-desc">Rapid response during floods, pandemics, and emergencies — providing essentials, medicines, and support when it matters most.</p>
+        <span class="program-tag">Disaster Relief</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── QUOTE ──────────────────────────────────────────────── -->
+  <section class="quote-section">
+    <div class="quote-bg-text" aria-hidden="true">"</div>
+    <blockquote class="reveal">
+      If we all do something, then together there is no problem that we cannot solve!
+    </blockquote>
+    <p class="quote-author reveal reveal-delay-1">— Prashant Shukla, Founder & President, NayePankh Foundation</p>
+  </section>
+
+  <!-- ── JOIN ──────────────────────────────────────────────── -->
+  <section class="section" id="join">
+    <div class="join-grid">
+      <div>
+        <p class="eyebrow reveal">Get Involved</p>
+        <h2 class="section-title reveal reveal-delay-1">Be the Change<br/>Someone Needs Today</h2>
+        <p class="section-body reveal reveal-delay-2">You don't need to be wealthy to make a difference. Every rupee, skill, and hour you offer changes a life. Here's how you can join hands with us:</p>
+        <div class="join-ways">
+          <div class="join-way reveal reveal-delay-1">
+            <div class="way-num">₹</div>
+            <div>
+              <div class="way-label">Donate</div>
+              <div class="way-desc">Any amount helps — your donation is 80G tax-exempt</div>
+            </div>
+          </div>
+          <div class="join-way reveal reveal-delay-2">
+            <div class="way-num">👐</div>
+            <div>
+              <div class="way-label">Volunteer</div>
+              <div class="way-desc">Offer your time at ground-level camps and events</div>
+            </div>
+          </div>
+          <div class="join-way reveal reveal-delay-3">
+            <div class="way-num">💡</div>
+            <div>
+              <div class="way-label">Share Skills</div>
+              <div class="way-desc">Teach, design, code, or mentor — your skills have impact</div>
+            </div>
+          </div>
+          <div class="join-way reveal reveal-delay-4">
+            <div class="way-num">📢</div>
+            <div>
+              <div class="way-label">Spread the Word</div>
+              <div class="way-desc">Share our mission with friends, family, and on social media</div>
+            </div>
+          </div>
+        </div>
+        <a href="https://nayepankh.com/donate" class="btn-cta reveal" target="_blank" style="margin-top:2rem;">
+          Join the Movement →
+        </a>
+      </div>
+      <div class="join-visual reveal">
+        <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin:0 auto 1.5rem;">
+          <circle cx="36" cy="36" r="36" fill="rgba(255,255,255,0.10)"/>
+          <path d="M36 56 C18 44, 6 32, 14 20 C20 10, 30 12, 35 26 C35.5 27.5, 35.8 30, 36 34Z" fill="#F59E0B"/>
+          <path d="M36 56 C54 44, 66 32, 58 20 C52 10, 42 12, 37 26 C36.5 27.5, 36.2 30, 36 34Z" fill="#F59E0B"/>
+          <ellipse cx="36" cy="57" rx="6" ry="8" fill="white" opacity="0.90"/>
+        </svg>
+        <div class="join-visual-title">Together We Fly Higher</div>
+        <div class="join-visual-sub" style="margin-top:0.75rem;">
+          Join 5,000+ volunteers across India who give their time and hearts every day.
+        </div>
+        <div style="margin-top:2rem;padding:1.5rem;background:rgba(255,255,255,0.10);border-radius:10px;text-align:left;">
+          <div style="font-size:0.75rem;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.65);margin-bottom:0.5rem;">Internship Opportunity</div>
+          <div style="color:#fff;font-weight:600;font-size:0.95rem;">Apply for an NGO Internship</div>
+          <div style="color:rgba(255,255,255,0.75);font-size:0.82rem;margin-top:0.4rem;line-height:1.6;">Gain real-world experience while making a genuine impact. Open to all students.</div>
+          <a href="https://nayepankh.com" target="_blank" style="display:inline-block;margin-top:1rem;padding:8px 20px;border-radius:50px;background:var(--saffron);color:#fff;font-weight:700;font-size:0.82rem;transition:background 0.3s;">Apply Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ────────────────────────────────────────────── -->
+  <section class="section section-alt" id="contact">
+    <div style="text-align:center;">
+      <p class="eyebrow reveal">Get In Touch</p>
+      <h2 class="section-title reveal reveal-delay-1" style="max-width:100%;text-align:center;">We'd Love to Hear From You</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <div class="contact-icon">📧</div>
+        <div class="contact-label">Email</div>
+        <a href="mailto:contact@nayepankh.com" class="contact-val">contact@nayepankh.com</a>
+      </div>
+      <div class="contact-card reveal reveal-delay-1">
+        <div class="contact-icon">📞</div>
+        <div class="contact-label">Phone</div>
+        <a href="tel:+918318500748" class="contact-val">+91 83185 00748</a>
+      </div>
+      <div class="contact-card reveal reveal-delay-2">
+        <div class="contact-icon">📍</div>
+        <div class="contact-label">Operations</div>
+        <span class="contact-val">Kanpur, Ghaziabad & More</span>
+      </div>
+      <div class="contact-card reveal reveal-delay-3">
+        <div class="contact-icon">🌐</div>
+        <div class="contact-label">Website</div>
+        <a href="https://nayepankh.com" target="_blank" class="contact-val">nayepankh.com</a>
+      </div>
+    </div>
+    <div class="social-row">
+      <!-- Instagram -->
+      <a class="social-btn" href="https://www.instagram.com/nayepankhfoundation" target="_blank" aria-label="Instagram">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <!-- LinkedIn -->
+      <a class="social-btn" href="https://www.linkedin.com/company/nayepankh" target="_blank" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <!-- YouTube -->
+      <a class="social-btn" href="https://www.youtube.com/@nayepankhfoundation" target="_blank" aria-label="YouTube">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42A2.78 2.78 0 0 0 20.6 4.46C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.4 19.54C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <!-- Facebook -->
+      <a class="social-btn" href="https://www.facebook.com/nayepankhfoundation" target="_blank" aria-label="Facebook">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <!-- Twitter -->
+      <a class="social-btn" href="https://www.twitter.com/nayepankh" target="_blank" aria-label="Twitter/X">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer>
+    <div>
+      <div class="footer-brand">NayePankh Foundation</div>
+      <div style="font-size:0.75rem;margin-top:4px;">UP Govt · 80G & 12A Registered NGO</div>
+    </div>
+    <div class="footer-links">
+      <a href="https://nayepankh.com/terms-and-conditions" target="_blank">Terms</a>
+      <a href="https://nayepankh.com/privacy-policy" target="_blank">Privacy</a>
+      <a href="https://nayepankh.com/cancellation-and-refund" target="_blank">Refund Policy</a>
+      <a href="https://nayepankh.com/our-certificates" target="_blank">Certificates</a>
+    </div>
+    <div class="footer-copy">© 2024 NayePankh Foundation. All rights reserved.</div>
+  </footer>
+
+  <!-- ── SCRIPTS ────────────────────────────────────────────── -->
+  <script src="script.js"></script>
+</body>
+</html>
